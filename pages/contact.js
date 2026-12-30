@@ -12,19 +12,19 @@ export default function Contact() {
             <div className='contactlogos'>
                 <div className='github'>
                     <a href='https://github.com/prijacash'>
-                        <img src='/icon.png' alt='github icon' width={70}/>
+                        <img src='/github.png' alt='github icon' width={70}/>
                     </a>
                 </div>
-                
-                <div className='email'>
-                    <a href='https://prijacash@gmail.com'>
-                        <img src='/Email.png' alt='email icon' width={100}/>
+
+                <div className='x'>
+                    <a href='https://x.com/prijacash'>
+                        <img src='/x.png' alt='X profile' width={70}/>
                     </a>
                 </div>
                 
                 <div className='linkedin'>
                     <a href='https://www.linkedin.com/in/prijacash/'>
-                        <img src='/LinkedIn.png' alt='linkedin icon' width={70}/>
+                        <img src='/linkedin.png' alt='linkedin icon' width={70}/>
                     </a>
                 </div>
 
