@@ -24,6 +24,17 @@ export default function Contact() {
                     </a>
                 </div>
 
+                <div className='mr-1 transform transition duration-500 hover:scale-110'>
+                    <a href='https://x.com/prijacash'>
+                        <Image
+                            src='/x.png'
+                            alt='X logo'
+                            height='75'
+                            width='75'
+                        />
+                    </a>
+                </div>
+
                 <div className='transform transition duration-500 hover:scale-110'>
                     <a href='https://github.com/prija-cash'>
                         <Image
